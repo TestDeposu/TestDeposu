@@ -8,14 +8,14 @@
     "sofia_bianchi": 53,
     "lucia_garcia": 53,
     "tiago_silva": 53,
-    "anna_kowalska": 52,
-    "elena_volkova": 52,
-    "michael_brown": 52,
-    "sarah_davis": 52,
-    "william_clark": 52,
-    "isabella_moore": 52,
-    "victoria_smith": 52,
-    "thomas_wright": 52,
+    "anna_kowalska": 53,
+    "elena_volkova": 53,
+    "michael_brown": 53,
+    "sarah_davis": 53,
+    "william_clark": 53,
+    "isabella_moore": 53,
+    "victoria_smith": 53,
+    "thomas_wright": 53,
     "camille_dubois": 52,
     "antoine_leroy": 52,
     "hannah_schmidt": 52,
@@ -3063,12 +3063,21 @@
     "Paulie Zahn: Not Human. Not Vampire. Something the Hidden World Has Never Seen. (Newmark Series, Book 1) (The Newmark Series)",
     "The Purloined Pint: He's been 25 years old since 1945. (Newmark Series, Book 0)",
     "The First Child: The first vampire rule she broke was the one that said she'd die. (Newmark Series, Book 2) (The Newmark Series)",
-    "River of Bones and Other Stories"
+    "River of Bones and Other Stories",
+    "Quinto's Challenge",
+    "The Revenant of Surolifia",
+    "Love Lethal, Death Divine",
+    "Mr. Yay",
+    "Sister Svangerd and the Not Quite Dead (The Loyal Opposition, #1)",
+    "Season of the Serpent (The Nameless Republic, #3)",
+    "The Restitching of Camille DuLaine (The Rivenlea Sphere, #2)",
+    "Everybody's Perfect",
+    "Traitors' Nest"
   ],
   "cycleState": {
     "currentCycleWeek": 1,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 5,
+    "currentWeekDay": 6,
     "dailyDistribution": [
       11,
       23,
@@ -3078,17 +3087,17 @@
       8,
       12
     ],
-    "lastRunDate": "2026-11-28",
-    "booksWrittenToday": 17
+    "lastRunDate": "2026-11-29",
+    "booksWrittenToday": 8
   },
   "authorsState": {
     "victoria_smith": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "thomas_wright": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "camille_dubois": {
       "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
@@ -3179,28 +3188,28 @@
       "remainingUses": 2
     },
     "anna_kowalska": {
-      "currentLocation": "having a quick espresso in a tailored suit before a private gallery viewing",
-      "remainingUses": 0
+      "currentLocation": "taking the family to a crowded pumpkin patch and apple orchard",
+      "remainingUses": 3
     },
     "elena_volkova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "michael_brown": {
       "currentLocation": "carving pumpkins and roasting seeds on a crisp autumn weekend",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "sarah_davis": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "william_clark": {
-      "currentLocation": "attending a parent-teacher conference on a chilly autumn evening",
-      "remainingUses": 0
+      "currentLocation": "recovering from a wild party on a stained thrift-store couch",
+      "remainingUses": 3
     },
     "isabella_moore": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 3
+      "remainingUses": 2
     }
   }
 }
