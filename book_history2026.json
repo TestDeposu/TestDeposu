@@ -16,18 +16,18 @@
     "isabella_moore": 53,
     "victoria_smith": 53,
     "thomas_wright": 53,
-    "camille_dubois": 52,
-    "antoine_leroy": 52,
-    "hannah_schmidt": 52,
-    "maximilian_fischer": 52,
-    "giulia_ricci": 52,
-    "marco_conti": 52,
-    "carmen_martinez": 52,
-    "diego_lopez": 52,
-    "beatriz_costa": 52,
-    "marta_wisniewska": 52,
-    "piotr_nowak": 52,
-    "olya_shevchenko": 52,
+    "camille_dubois": 53,
+    "antoine_leroy": 53,
+    "hannah_schmidt": 53,
+    "maximilian_fischer": 53,
+    "giulia_ricci": 53,
+    "marco_conti": 53,
+    "carmen_martinez": 53,
+    "diego_lopez": 53,
+    "beatriz_costa": 53,
+    "marta_wisniewska": 53,
+    "piotr_nowak": 53,
+    "olya_shevchenko": 53,
     "irina_ivanova": 52,
     "natalia_sokolova": 52
   },
@@ -3072,12 +3072,25 @@
     "Season of the Serpent (The Nameless Republic, #3)",
     "The Restitching of Camille DuLaine (The Rivenlea Sphere, #2)",
     "Everybody's Perfect",
-    "Traitors' Nest"
+    "Traitors' Nest",
+    "Kill All Wizards (The Barbaric Ledgers, #1)",
+    "The Rainshadow Orphans (Rainshadow, #1)",
+    "The Salt King",
+    "The Bloodweaver (The Weaver Saga, #1)",
+    "The Demonic Inventions of Aurelie Blake",
+    "Code and Codex",
+    "An Accident of Dragons",
+    "Entwined (The Entwined Duology, #1)",
+    "The Forest on the Edge of Time",
+    "The Witch Below the Dreaming Wood",
+    "Cabaret in Flames",
+    "All We Have Is Time",
+    "To Steal a Throne"
   ],
   "cycleState": {
     "currentCycleWeek": 1,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 6,
+    "currentWeekDay": 7,
     "dailyDistribution": [
       11,
       23,
@@ -3087,8 +3100,8 @@
       8,
       12
     ],
-    "lastRunDate": "2026-11-29",
-    "booksWrittenToday": 8
+    "lastRunDate": "2026-11-30",
+    "booksWrittenToday": 12
   },
   "authorsState": {
     "victoria_smith": {
@@ -3101,51 +3114,51 @@
     },
     "camille_dubois": {
       "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "antoine_leroy": {
       "currentLocation": "writing while the kids are finally asleep in the next room",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "hannah_schmidt": {
       "currentLocation": "writing amidst the chaos of the family kitchen table on a lazy Sunday",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "maximilian_fischer": {
       "currentLocation": "sitting on the couch doing weekly meal prep and reading",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "giulia_ricci": {
       "currentLocation": "sitting at a messy, disorganized desk littered with cheap coffee cups",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "marco_conti": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "carmen_martinez": {
-      "currentLocation": "raking a massive pile of autumn leaves in the front yard after work",
-      "remainingUses": 0
+      "currentLocation": "writing during a quick lunch break in a noisy office cafeteria",
+      "remainingUses": 4
     },
     "diego_lopez": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "beatriz_costa": {
       "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "marta_wisniewska": {
       "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "piotr_nowak": {
       "currentLocation": "tasting aged whiskey at a private corporate retreat",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "olya_shevchenko": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "irina_ivanova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
