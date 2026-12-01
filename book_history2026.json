@@ -1,14 +1,14 @@
 {
   "authors": {
-    "olivia_harris": 53,
-    "james_miller": 53,
-    "emma_thompson": 53,
-    "chloe_laurent": 53,
-    "klaus_weber": 53,
-    "sofia_bianchi": 53,
-    "lucia_garcia": 53,
-    "tiago_silva": 53,
-    "anna_kowalska": 53,
+    "olivia_harris": 54,
+    "james_miller": 54,
+    "emma_thompson": 54,
+    "chloe_laurent": 54,
+    "klaus_weber": 54,
+    "sofia_bianchi": 54,
+    "lucia_garcia": 54,
+    "tiago_silva": 54,
+    "anna_kowalska": 54,
     "elena_volkova": 53,
     "michael_brown": 53,
     "sarah_davis": 53,
@@ -28,8 +28,8 @@
     "marta_wisniewska": 53,
     "piotr_nowak": 53,
     "olya_shevchenko": 53,
-    "irina_ivanova": 52,
-    "natalia_sokolova": 52
+    "irina_ivanova": 53,
+    "natalia_sokolova": 53
   },
   "books": [
     "Untitled (A Court of Thorns and Roses, #6)",
@@ -3085,23 +3085,35 @@
     "The Witch Below the Dreaming Wood",
     "Cabaret in Flames",
     "All We Have Is Time",
-    "To Steal a Throne"
+    "To Steal a Throne",
+    "The Divine Gardener's Handbook",
+    "Wickhills",
+    "The Tinder Box: The enchanting tale of spellcraft and devilry, witchcraft and trickery",
+    "A Realm Undone (The Severed Era, #1)",
+    "A Barista's Guide to Love & Larceny",
+    "Honor & Heresy",
+    "The Daughter Who Remains (She Who Knows, #3)",
+    "A Dance of Burning Blades (Invoker Trilogy, #2)",
+    "The Republic of Memory (The Song of the Safina #1)",
+    "Children of Owl",
+    "The Killing Spell",
+    "The Shape of Monsters (The Moon Heresies Book 2)"
   ],
   "cycleState": {
-    "currentCycleWeek": 1,
+    "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 7,
+    "currentWeekDay": 1,
     "dailyDistribution": [
       11,
       23,
-      21,
-      13,
-      17,
       8,
+      17,
+      13,
+      21,
       12
     ],
-    "lastRunDate": "2026-11-30",
-    "booksWrittenToday": 12
+    "lastRunDate": "2026-12-1",
+    "booksWrittenToday": 11
   },
   "authorsState": {
     "victoria_smith": {
@@ -3161,48 +3173,48 @@
       "remainingUses": 2
     },
     "irina_ivanova": {
-      "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 0
+      "currentLocation": "writing during a 15-minute break on a grueling night shift",
+      "remainingUses": 3
     },
     "natalia_sokolova": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "olivia_harris": {
       "currentLocation": "writing amidst the chaos of the family kitchen table on a lazy Sunday",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "james_miller": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "emma_thompson": {
       "currentLocation": "sitting in an expansive personal library during a rare quiet morning",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "chloe_laurent": {
       "currentLocation": "writing between high-stakes board meetings in a glass corner office",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "klaus_weber": {
       "currentLocation": "having a quick espresso in a tailored suit before a private gallery viewing",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "sofia_bianchi": {
       "currentLocation": "hosting an exclusive autumn wine-tasting weekend at a private vineyard",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "lucia_garcia": {
       "currentLocation": "attending an elite autumn literary festival in New England",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "tiago_silva": {
       "currentLocation": "carving pumpkins and roasting seeds on a crisp autumn weekend",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "anna_kowalska": {
       "currentLocation": "taking the family to a crowded pumpkin patch and apple orchard",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "elena_volkova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
