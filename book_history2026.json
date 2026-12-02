@@ -1,7 +1,7 @@
 {
   "authors": {
-    "olivia_harris": 54,
-    "james_miller": 54,
+    "olivia_harris": 55,
+    "james_miller": 55,
     "emma_thompson": 54,
     "chloe_laurent": 54,
     "klaus_weber": 54,
@@ -9,27 +9,27 @@
     "lucia_garcia": 54,
     "tiago_silva": 54,
     "anna_kowalska": 54,
-    "elena_volkova": 53,
-    "michael_brown": 53,
-    "sarah_davis": 53,
-    "william_clark": 53,
-    "isabella_moore": 53,
-    "victoria_smith": 53,
-    "thomas_wright": 53,
-    "camille_dubois": 53,
-    "antoine_leroy": 53,
-    "hannah_schmidt": 53,
-    "maximilian_fischer": 53,
-    "giulia_ricci": 53,
-    "marco_conti": 53,
-    "carmen_martinez": 53,
-    "diego_lopez": 53,
-    "beatriz_costa": 53,
-    "marta_wisniewska": 53,
-    "piotr_nowak": 53,
-    "olya_shevchenko": 53,
-    "irina_ivanova": 53,
-    "natalia_sokolova": 53
+    "elena_volkova": 54,
+    "michael_brown": 54,
+    "sarah_davis": 54,
+    "william_clark": 54,
+    "isabella_moore": 54,
+    "victoria_smith": 54,
+    "thomas_wright": 54,
+    "camille_dubois": 54,
+    "antoine_leroy": 54,
+    "hannah_schmidt": 54,
+    "maximilian_fischer": 54,
+    "giulia_ricci": 54,
+    "marco_conti": 54,
+    "carmen_martinez": 54,
+    "diego_lopez": 54,
+    "beatriz_costa": 54,
+    "marta_wisniewska": 54,
+    "piotr_nowak": 54,
+    "olya_shevchenko": 54,
+    "irina_ivanova": 54,
+    "natalia_sokolova": 54
   },
   "books": [
     "Untitled (A Court of Thorns and Roses, #6)",
@@ -3097,12 +3097,38 @@
     "The Republic of Memory (The Song of the Safina #1)",
     "Children of Owl",
     "The Killing Spell",
-    "The Shape of Monsters (The Moon Heresies Book 2)"
+    "The Shape of Monsters (The Moon Heresies Book 2)",
+    "Warm Bodies: A Short Story",
+    "A Conspiracy of Charming Monsters: Illustrated Tales from Elfhame (The Folk of the Air)",
+    "Queen of Foxes (Rinley Renard #1)",
+    "To the Rotting End (The Cinderlands Saga, #1)",
+    "The Blade and the Last Sacrifice (Broken Accords)",
+    "Enemies to Lawyers",
+    "The Sleepwalker",
+    "Through the Gathering Storm (Starlight Grove, #4)",
+    "And the Stars Align (This Woven Kingdom, #5)",
+    "Only in Summer (Barry’s Bay, #3)",
+    "The Summer We Happened: A Novel (Bellinger Sisters, 3)",
+    "The Missing",
+    "This Treacherous Night",
+    "The Top Job",
+    "Delicious Minds",
+    "Werewolves of Waffle Hutch",
+    "One of His (The Killer Between Us #1)",
+    "She Dies at Dawn",
+    "Blood Cinder Witch (The Firebringer Duology, 1)",
+    "While the Forest Burns",
+    "Bargaining with Beasts",
+    "This House Has a Murder Problem: A Mystery",
+    "The Miracles: A Novel",
+    "Rot Girl Summer",
+    "The Lobster Plot (Midcoast Maine Mystery, #1)",
+    "The Summer After You"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 1,
+    "currentWeekDay": 2,
     "dailyDistribution": [
       11,
       23,
@@ -3112,81 +3138,81 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-1",
-    "booksWrittenToday": 11
+    "lastRunDate": "2026-12-2",
+    "booksWrittenToday": 23
   },
   "authorsState": {
     "victoria_smith": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "thomas_wright": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "camille_dubois": {
       "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "antoine_leroy": {
-      "currentLocation": "writing while the kids are finally asleep in the next room",
-      "remainingUses": 0
+      "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
+      "remainingUses": 3
     },
     "hannah_schmidt": {
-      "currentLocation": "writing amidst the chaos of the family kitchen table on a lazy Sunday",
-      "remainingUses": 0
+      "currentLocation": "typing furiously on a smartphone during a crowded subway commute",
+      "remainingUses": 2
     },
     "maximilian_fischer": {
-      "currentLocation": "sitting on the couch doing weekly meal prep and reading",
-      "remainingUses": 0
+      "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
+      "remainingUses": 3
     },
     "giulia_ricci": {
       "currentLocation": "sitting at a messy, disorganized desk littered with cheap coffee cups",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "marco_conti": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "carmen_martinez": {
       "currentLocation": "writing during a quick lunch break in a noisy office cafeteria",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "diego_lopez": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "beatriz_costa": {
       "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "marta_wisniewska": {
       "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "piotr_nowak": {
-      "currentLocation": "tasting aged whiskey at a private corporate retreat",
-      "remainingUses": 0
+      "currentLocation": "currently hiding in the back corner of a quiet, free public library",
+      "remainingUses": 3
     },
     "olya_shevchenko": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "irina_ivanova": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "natalia_sokolova": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "olivia_harris": {
-      "currentLocation": "writing amidst the chaos of the family kitchen table on a lazy Sunday",
-      "remainingUses": 0
+      "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
+      "remainingUses": 3
     },
     "james_miller": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "emma_thompson": {
       "currentLocation": "sitting in an expansive personal library during a rare quiet morning",
@@ -3218,23 +3244,23 @@
     },
     "elena_volkova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "michael_brown": {
-      "currentLocation": "carving pumpkins and roasting seeds on a crisp autumn weekend",
-      "remainingUses": 0
+      "currentLocation": "shoveling the driveway before the morning commute",
+      "remainingUses": 3
     },
     "sarah_davis": {
-      "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 0
+      "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
+      "remainingUses": 2
     },
     "william_clark": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "isabella_moore": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 2
+      "remainingUses": 1
     }
   }
 }
