@@ -2,14 +2,14 @@
   "authors": {
     "olivia_harris": 55,
     "james_miller": 55,
-    "emma_thompson": 54,
-    "chloe_laurent": 54,
-    "klaus_weber": 54,
-    "sofia_bianchi": 54,
-    "lucia_garcia": 54,
-    "tiago_silva": 54,
-    "anna_kowalska": 54,
-    "elena_volkova": 54,
+    "emma_thompson": 55,
+    "chloe_laurent": 55,
+    "klaus_weber": 55,
+    "sofia_bianchi": 55,
+    "lucia_garcia": 55,
+    "tiago_silva": 55,
+    "anna_kowalska": 55,
+    "elena_volkova": 55,
     "michael_brown": 54,
     "sarah_davis": 54,
     "william_clark": 54,
@@ -3123,12 +3123,20 @@
     "The Miracles: A Novel",
     "Rot Girl Summer",
     "The Lobster Plot (Midcoast Maine Mystery, #1)",
-    "The Summer After You"
+    "The Summer After You",
+    "See Jane Run: A Novel (A Juniper Grey Novel, 1)",
+    "Only Children",
+    "Here For You",
+    "Up in Smoke (Oak Valley, #2)",
+    "Dark Lotus Blooming",
+    "What Didn't Burn",
+    "Vanishing Points",
+    "Hog"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 2,
+    "currentWeekDay": 3,
     "dailyDistribution": [
       11,
       23,
@@ -3138,8 +3146,8 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-2",
-    "booksWrittenToday": 23
+    "lastRunDate": "2026-12-3",
+    "booksWrittenToday": 8
   },
   "authorsState": {
     "victoria_smith": {
@@ -3216,35 +3224,35 @@
     },
     "emma_thompson": {
       "currentLocation": "sitting in an expansive personal library during a rare quiet morning",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "chloe_laurent": {
-      "currentLocation": "writing between high-stakes board meetings in a glass corner office",
-      "remainingUses": 0
+      "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
+      "remainingUses": 2
     },
     "klaus_weber": {
-      "currentLocation": "having a quick espresso in a tailored suit before a private gallery viewing",
-      "remainingUses": 0
+      "currentLocation": "writing during a 15-minute break on a grueling night shift",
+      "remainingUses": 4
     },
     "sofia_bianchi": {
       "currentLocation": "hosting an exclusive autumn wine-tasting weekend at a private vineyard",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "lucia_garcia": {
       "currentLocation": "attending an elite autumn literary festival in New England",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "tiago_silva": {
       "currentLocation": "carving pumpkins and roasting seeds on a crisp autumn weekend",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "anna_kowalska": {
       "currentLocation": "taking the family to a crowded pumpkin patch and apple orchard",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "elena_volkova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "michael_brown": {
       "currentLocation": "shoveling the driveway before the morning commute",
