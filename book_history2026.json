@@ -10,23 +10,23 @@
     "tiago_silva": 55,
     "anna_kowalska": 55,
     "elena_volkova": 55,
-    "michael_brown": 54,
-    "sarah_davis": 54,
-    "william_clark": 54,
-    "isabella_moore": 54,
-    "victoria_smith": 54,
-    "thomas_wright": 54,
-    "camille_dubois": 54,
-    "antoine_leroy": 54,
-    "hannah_schmidt": 54,
-    "maximilian_fischer": 54,
-    "giulia_ricci": 54,
-    "marco_conti": 54,
-    "carmen_martinez": 54,
-    "diego_lopez": 54,
-    "beatriz_costa": 54,
-    "marta_wisniewska": 54,
-    "piotr_nowak": 54,
+    "michael_brown": 55,
+    "sarah_davis": 55,
+    "william_clark": 55,
+    "isabella_moore": 55,
+    "victoria_smith": 55,
+    "thomas_wright": 55,
+    "camille_dubois": 55,
+    "antoine_leroy": 55,
+    "hannah_schmidt": 55,
+    "maximilian_fischer": 55,
+    "giulia_ricci": 55,
+    "marco_conti": 55,
+    "carmen_martinez": 55,
+    "diego_lopez": 55,
+    "beatriz_costa": 55,
+    "marta_wisniewska": 55,
+    "piotr_nowak": 55,
     "olya_shevchenko": 54,
     "irina_ivanova": 54,
     "natalia_sokolova": 54
@@ -3131,12 +3131,30 @@
     "Dark Lotus Blooming",
     "What Didn't Burn",
     "Vanishing Points",
-    "Hog"
+    "Hog",
+    "Delicate Creatures",
+    "This Crown Will Not Rule Me (Maggie the Undying, #2)",
+    "Untitled (Thursday Murder Club, #6)",
+    "Tyrant (The Lyrian Sea #2)",
+    "Nyx - The Night (Goddesses of the Underworld, #3)",
+    "Elysian (Keeper of the Lost Cities #10)",
+    "Old Haunts (Ghosted, #3)",
+    "The Four Year Crush (Wildwood Society, #4)",
+    "State of Exile",
+    "The Knight & the Bookseller",
+    "The Last Prince of Hell (The Wicked Powers, #2)",
+    "Luna Wolves: from Sunday Times bestseller Elena Armas comes a brand-new spicy, angsty shifter romance for 2027",
+    "Be a Man",
+    "False Idols: A Novel",
+    "Girl, Revealed (An Ella Dark FBI Suspense Thriller—Book 41)",
+    "Prodigal Tiger",
+    "Rabbit, Fox, Tar",
+    "I Could Be Famous: Stories"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 3,
+    "currentWeekDay": 4,
     "dailyDistribution": [
       11,
       23,
@@ -3146,61 +3164,61 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-3",
-    "booksWrittenToday": 8
+    "lastRunDate": "2026-12-4",
+    "booksWrittenToday": 17
   },
   "authorsState": {
     "victoria_smith": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "thomas_wright": {
-      "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 0
+      "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
+      "remainingUses": 2
     },
     "camille_dubois": {
       "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "antoine_leroy": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "hannah_schmidt": {
       "currentLocation": "typing furiously on a smartphone during a crowded subway commute",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "maximilian_fischer": {
       "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "giulia_ricci": {
       "currentLocation": "sitting at a messy, disorganized desk littered with cheap coffee cups",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "marco_conti": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "carmen_martinez": {
       "currentLocation": "writing during a quick lunch break in a noisy office cafeteria",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "diego_lopez": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "beatriz_costa": {
       "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "marta_wisniewska": {
-      "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 0
+      "currentLocation": "trudging through gray, slushy city snow to get to a minimum wage job",
+      "remainingUses": 4
     },
     "piotr_nowak": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "olya_shevchenko": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
@@ -3256,19 +3274,19 @@
     },
     "michael_brown": {
       "currentLocation": "shoveling the driveway before the morning commute",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "sarah_davis": {
       "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "william_clark": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "isabella_moore": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 1
+      "remainingUses": 0
     }
   }
 }
