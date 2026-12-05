@@ -1,15 +1,15 @@
 {
   "authors": {
-    "olivia_harris": 55,
-    "james_miller": 55,
-    "emma_thompson": 55,
-    "chloe_laurent": 55,
-    "klaus_weber": 55,
-    "sofia_bianchi": 55,
-    "lucia_garcia": 55,
-    "tiago_silva": 55,
-    "anna_kowalska": 55,
-    "elena_volkova": 55,
+    "olivia_harris": 56,
+    "james_miller": 56,
+    "emma_thompson": 56,
+    "chloe_laurent": 56,
+    "klaus_weber": 56,
+    "sofia_bianchi": 56,
+    "lucia_garcia": 56,
+    "tiago_silva": 56,
+    "anna_kowalska": 56,
+    "elena_volkova": 56,
     "michael_brown": 55,
     "sarah_davis": 55,
     "william_clark": 55,
@@ -27,9 +27,9 @@
     "beatriz_costa": 55,
     "marta_wisniewska": 55,
     "piotr_nowak": 55,
-    "olya_shevchenko": 54,
-    "irina_ivanova": 54,
-    "natalia_sokolova": 54
+    "olya_shevchenko": 55,
+    "irina_ivanova": 55,
+    "natalia_sokolova": 55
   },
   "books": [
     "Untitled (A Court of Thorns and Roses, #6)",
@@ -3149,12 +3149,30 @@
     "Girl, Revealed (An Ella Dark FBI Suspense Thriller—Book 41)",
     "Prodigal Tiger",
     "Rabbit, Fox, Tar",
-    "I Could Be Famous: Stories"
+    "I Could Be Famous: Stories",
+    "Witch Queen Rising",
+    "Bound by Fury",
+    "Death Card",
+    "I'm the Undertow: A Novel",
+    "Burn the Sea (Burn the Sea #1)",
+    "Be Not Afraid (Be Not Afraid #1)",
+    "When You're Brave Enough",
+    "The Free Verse Society",
+    "All the Scattered Stars",
+    "Child of the Dragon (Pact of the Ancients, #1)",
+    "Whispers of the Pale Witch",
+    "Thoughts Be Bloody",
+    "The Lustrous Dark",
+    "Tidespeaker (Tidespeaker, #1)",
+    "Spellwright",
+    "Little Monsters",
+    "Saltswept (The Earthsalt Duology, #1)",
+    "The Boy With the Heart of Sea Glass"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 4,
+    "currentWeekDay": 5,
     "dailyDistribution": [
       11,
       23,
@@ -3164,8 +3182,8 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-4",
-    "booksWrittenToday": 17
+    "lastRunDate": "2026-12-5",
+    "booksWrittenToday": 13
   },
   "authorsState": {
     "victoria_smith": {
@@ -3222,55 +3240,55 @@
     },
     "olya_shevchenko": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "irina_ivanova": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "natalia_sokolova": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "olivia_harris": {
       "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "james_miller": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "emma_thompson": {
-      "currentLocation": "sitting in an expansive personal library during a rare quiet morning",
-      "remainingUses": 0
+      "currentLocation": "relaxing on a bear rug by the fireplace in a Swiss ski chalet",
+      "remainingUses": 3
     },
     "chloe_laurent": {
       "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "klaus_weber": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "sofia_bianchi": {
       "currentLocation": "hosting an exclusive autumn wine-tasting weekend at a private vineyard",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "lucia_garcia": {
       "currentLocation": "attending an elite autumn literary festival in New England",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "tiago_silva": {
-      "currentLocation": "carving pumpkins and roasting seeds on a crisp autumn weekend",
-      "remainingUses": 0
+      "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
+      "remainingUses": 3
     },
     "anna_kowalska": {
       "currentLocation": "taking the family to a crowded pumpkin patch and apple orchard",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "elena_volkova": {
       "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "michael_brown": {
       "currentLocation": "shoveling the driveway before the morning commute",
