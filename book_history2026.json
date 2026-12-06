@@ -1,6 +1,6 @@
 {
   "authors": {
-    "olivia_harris": 56,
+    "olivia_harris": 57,
     "james_miller": 56,
     "emma_thompson": 56,
     "chloe_laurent": 56,
@@ -10,26 +10,26 @@
     "tiago_silva": 56,
     "anna_kowalska": 56,
     "elena_volkova": 56,
-    "michael_brown": 55,
-    "sarah_davis": 55,
-    "william_clark": 55,
-    "isabella_moore": 55,
-    "victoria_smith": 55,
-    "thomas_wright": 55,
-    "camille_dubois": 55,
-    "antoine_leroy": 55,
-    "hannah_schmidt": 55,
-    "maximilian_fischer": 55,
-    "giulia_ricci": 55,
-    "marco_conti": 55,
-    "carmen_martinez": 55,
-    "diego_lopez": 55,
-    "beatriz_costa": 55,
-    "marta_wisniewska": 55,
-    "piotr_nowak": 55,
-    "olya_shevchenko": 55,
-    "irina_ivanova": 55,
-    "natalia_sokolova": 55
+    "michael_brown": 56,
+    "sarah_davis": 56,
+    "william_clark": 56,
+    "isabella_moore": 56,
+    "victoria_smith": 56,
+    "thomas_wright": 56,
+    "camille_dubois": 56,
+    "antoine_leroy": 56,
+    "hannah_schmidt": 56,
+    "maximilian_fischer": 56,
+    "giulia_ricci": 56,
+    "marco_conti": 56,
+    "carmen_martinez": 56,
+    "diego_lopez": 56,
+    "beatriz_costa": 56,
+    "marta_wisniewska": 56,
+    "piotr_nowak": 56,
+    "olya_shevchenko": 56,
+    "irina_ivanova": 56,
+    "natalia_sokolova": 56
   },
   "books": [
     "Untitled (A Court of Thorns and Roses, #6)",
@@ -3167,12 +3167,53 @@
     "Spellwright",
     "Little Monsters",
     "Saltswept (The Earthsalt Duology, #1)",
-    "The Boy With the Heart of Sea Glass"
+    "The Boy With the Heart of Sea Glass",
+    "In the Country I Love",
+    "The Celestial Seas",
+    "Godstorm",
+    "Fall for Me (Blue Crescent Harbor #2)",
+    "Something Selfish (Sterling Springs #1)",
+    "Summer Loving",
+    "Runnin' From Guilt",
+    "Win Me Back (Blue Crescent Harbor #3)",
+    "Thighs Wide Shut",
+    "Untitled (Fae & Alchemy, #3)",
+    "The Wolf Queen (The Wolf King, #3)",
+    "Tempting Fate (Tempting Fate, #1)",
+    "The Cost of Blood and Bonds",
+    "Daughter of the Scepter (Children of Destiny, #1)",
+    "But I Digretch: Quirky Short Stories",
+    "A Wild Radiance",
+    "The Color of Time",
+    "You're No Better",
+    "Griffin (The Billionaires of Whispers #6)",
+    "Secrets Within The Mists: Book 2 (The Secret Series)",
+    "Crosby (Portland Wildfire, #1)",
+    "#Resort Crush (Lakeview Harbor #4)",
+    "Home and Heist (Solving for Pie: Cletus and Jenn Mysteries Series, #3)",
+    "Fight It Until We Can't (Brewhouse Book Club #2)",
+    "Keep Me Safe (Dangerous Obsession Book, #2)",
+    "The Tether Protocol (Sovereign, #2)",
+    "Cursed Queen (Once Upon Ever After #1B)",
+    "Shoot Your Pucking Shot (Ice Lords #3)",
+    "Taming my Human (The Dragocracy Chronicles #3)",
+    "Devious Revenge (Vicious Sinners #5)",
+    "Giddy Up Orc Cowboy (Brides of the Lonesome Creek Orcs #6)",
+    "About Bucking Time",
+    "Renegade Hawke (The Hawke Family Second Generation #7)",
+    "Stay With Me (Dangerous Obsession #1)",
+    "Crossroads (Ashford Creek Book 2)",
+    "The Blocks We Make (Rixton U #2)",
+    "Rushed: An NFL Dynasty Romance (The Coopers: An NFL Dynasty Romance Book 2)",
+    "Mr. Shortstop",
+    "Heartless Devil (Saint Vale #1)",
+    "Barons of Sorrow (Royals of Forsyth University, #11)",
+    "Embers and Echoes : Maple Valley"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 5,
+    "currentWeekDay": 6,
     "dailyDistribution": [
       11,
       23,
@@ -3182,77 +3223,77 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-5",
-    "booksWrittenToday": 13
+    "lastRunDate": "2026-12-6",
+    "booksWrittenToday": 21
   },
   "authorsState": {
     "victoria_smith": {
-      "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 0
+      "currentLocation": "writing while the kids are finally asleep in the next room",
+      "remainingUses": 2
     },
     "thomas_wright": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "camille_dubois": {
       "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "antoine_leroy": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "hannah_schmidt": {
       "currentLocation": "typing furiously on a smartphone during a crowded subway commute",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "maximilian_fischer": {
       "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "giulia_ricci": {
       "currentLocation": "sitting at a messy, disorganized desk littered with cheap coffee cups",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "marco_conti": {
-      "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 0
+      "currentLocation": "drinking cheap liquor to stay warm during a city blackout",
+      "remainingUses": 4
     },
     "carmen_martinez": {
       "currentLocation": "writing during a quick lunch break in a noisy office cafeteria",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "diego_lopez": {
-      "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 0
+      "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
+      "remainingUses": 4
     },
     "beatriz_costa": {
-      "currentLocation": "watching the wind blow trash down a lonely city alleyway",
-      "remainingUses": 0
+      "currentLocation": "crashing on a friend's floor to avoid their own freezing apartment",
+      "remainingUses": 4
     },
     "marta_wisniewska": {
       "currentLocation": "trudging through gray, slushy city snow to get to a minimum wage job",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "piotr_nowak": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "olya_shevchenko": {
-      "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 0
+      "currentLocation": "drinking cheap liquor to stay warm during a city blackout",
+      "remainingUses": 2
     },
     "irina_ivanova": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "natalia_sokolova": {
-      "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 0
+      "currentLocation": "crashing on a friend's floor to avoid their own freezing apartment",
+      "remainingUses": 3
     },
     "olivia_harris": {
       "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
-      "remainingUses": 2
+      "remainingUses": 0
     },
     "james_miller": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
@@ -3292,19 +3333,19 @@
     },
     "michael_brown": {
       "currentLocation": "shoveling the driveway before the morning commute",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "sarah_davis": {
       "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "william_clark": {
       "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "isabella_moore": {
-      "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 0
+      "currentLocation": "enjoying a rare quiet Saturday morning with a large pot of coffee",
+      "remainingUses": 4
     }
   }
 }
