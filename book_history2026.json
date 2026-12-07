@@ -1,18 +1,18 @@
 {
   "authors": {
     "olivia_harris": 57,
-    "james_miller": 56,
-    "emma_thompson": 56,
-    "chloe_laurent": 56,
-    "klaus_weber": 56,
-    "sofia_bianchi": 56,
-    "lucia_garcia": 56,
-    "tiago_silva": 56,
-    "anna_kowalska": 56,
-    "elena_volkova": 56,
-    "michael_brown": 56,
-    "sarah_davis": 56,
-    "william_clark": 56,
+    "james_miller": 57,
+    "emma_thompson": 57,
+    "chloe_laurent": 57,
+    "klaus_weber": 57,
+    "sofia_bianchi": 57,
+    "lucia_garcia": 57,
+    "tiago_silva": 57,
+    "anna_kowalska": 57,
+    "elena_volkova": 57,
+    "michael_brown": 57,
+    "sarah_davis": 57,
+    "william_clark": 57,
     "isabella_moore": 56,
     "victoria_smith": 56,
     "thomas_wright": 56,
@@ -3208,12 +3208,34 @@
     "Mr. Shortstop",
     "Heartless Devil (Saint Vale #1)",
     "Barons of Sorrow (Royals of Forsyth University, #11)",
-    "Embers and Echoes : Maple Valley"
+    "Embers and Echoes : Maple Valley",
+    "The Caretaker",
+    "Midnight Prince (Once Upon Ever After #2)",
+    "City of Widows",
+    "Code Name: Harbor (Jameson Force Seattle, #2)",
+    "Lover Enthroned (Black Dagger Brotherhood, #24)",
+    "Scored: An NFL Dynasty Romance (The Coopers #4)",
+    "Fifth Avenue Flirt (The Manhattan Billionaires Book 2)",
+    "Julian (New York Vipers, #2)",
+    "A Simple Regret (Cooper Town Boys #4)",
+    "Break Me (Raven's Gift Book 1)",
+    "Twined Fates (Tangled Hearts, #3)",
+    "Lycans & Lattes (Maple Hollow, #3)",
+    "Venomous Games (The Venomous Series)",
+    "The Heart Library: Discovering the Magic in Our Lives",
+    "The Candy Cane Island Caper",
+    "Death and Duct Tape",
+    "Win Me Back (Blue Crescent Harbor, #3)",
+    "The Cost of Blood and Bonds (The Costbound, #1)",
+    "Bride of Darkwater (Kingdom of Diamonds and Dragons, #1)",
+    "HEAD$ & TAL£S",
+    "An Accident of Dragons (Tales of Summer #1)",
+    "The Tinder Box: The enchanting tale of spellcraft and devilry, witchcraft and trickery from the winner of the World Fantasy Award"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 6,
+    "currentWeekDay": 7,
     "dailyDistribution": [
       11,
       23,
@@ -3223,8 +3245,8 @@
       21,
       12
     ],
-    "lastRunDate": "2026-12-6",
-    "booksWrittenToday": 21
+    "lastRunDate": "2026-12-7",
+    "booksWrittenToday": 12
   },
   "authorsState": {
     "victoria_smith": {
@@ -3297,51 +3319,51 @@
     },
     "james_miller": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "emma_thompson": {
       "currentLocation": "relaxing on a bear rug by the fireplace in a Swiss ski chalet",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "chloe_laurent": {
       "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "klaus_weber": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "sofia_bianchi": {
-      "currentLocation": "hosting an exclusive autumn wine-tasting weekend at a private vineyard",
-      "remainingUses": 0
+      "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
+      "remainingUses": 2
     },
     "lucia_garcia": {
-      "currentLocation": "attending an elite autumn literary festival in New England",
-      "remainingUses": 0
+      "currentLocation": "attending a private winter art auction in the city",
+      "remainingUses": 2
     },
     "tiago_silva": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "anna_kowalska": {
-      "currentLocation": "taking the family to a crowded pumpkin patch and apple orchard",
-      "remainingUses": 0
+      "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
+      "remainingUses": 3
     },
     "elena_volkova": {
-      "currentLocation": "taking notes during a prestigious autumn literature symposium",
-      "remainingUses": 0
+      "currentLocation": "working remotely from a luxury hotel in Zurich while a blizzard rages outside",
+      "remainingUses": 3
     },
     "michael_brown": {
       "currentLocation": "shoveling the driveway before the morning commute",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "sarah_davis": {
-      "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 0
+      "currentLocation": "sitting on the couch doing weekly meal prep and reading",
+      "remainingUses": 4
     },
     "william_clark": {
-      "currentLocation": "recovering from a wild party on a stained thrift-store couch",
-      "remainingUses": 0
+      "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
+      "remainingUses": 3
     },
     "isabella_moore": {
       "currentLocation": "enjoying a rare quiet Saturday morning with a large pot of coffee",
