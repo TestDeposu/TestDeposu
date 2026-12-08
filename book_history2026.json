@@ -13,8 +13,8 @@
     "michael_brown": 57,
     "sarah_davis": 57,
     "william_clark": 57,
-    "isabella_moore": 56,
-    "victoria_smith": 56,
+    "isabella_moore": 57,
+    "victoria_smith": 57,
     "thomas_wright": 56,
     "camille_dubois": 56,
     "antoine_leroy": 56,
@@ -3230,28 +3230,33 @@
     "Bride of Darkwater (Kingdom of Diamonds and Dragons, #1)",
     "HEAD$ & TAL£S",
     "An Accident of Dragons (Tales of Summer #1)",
-    "The Tinder Box: The enchanting tale of spellcraft and devilry, witchcraft and trickery from the winner of the World Fantasy Award"
+    "The Tinder Box: The enchanting tale of spellcraft and devilry, witchcraft and trickery from the winner of the World Fantasy Award",
+    "There Are No Giant Crabs in This Novel (John Dies at the End #5)",
+    "Until Our Voices Meet",
+    "Until the Sand Claims Us",
+    "A Wild Radiance:",
+    "Scored (The Coopers #4)"
   ],
   "cycleState": {
-    "currentCycleWeek": 2,
+    "currentCycleWeek": 3,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 7,
+    "currentWeekDay": 1,
     "dailyDistribution": [
+      19,
+      9,
+      7,
+      20,
       11,
-      23,
-      8,
-      17,
-      13,
-      21,
+      15,
       12
     ],
-    "lastRunDate": "2026-12-7",
-    "booksWrittenToday": 12
+    "lastRunDate": "2026-12-8",
+    "booksWrittenToday": 2
   },
   "authorsState": {
     "victoria_smith": {
       "currentLocation": "writing while the kids are finally asleep in the next room",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "thomas_wright": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
@@ -3367,7 +3372,7 @@
     },
     "isabella_moore": {
       "currentLocation": "enjoying a rare quiet Saturday morning with a large pot of coffee",
-      "remainingUses": 4
+      "remainingUses": 3
     }
   }
 }
