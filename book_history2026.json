@@ -3240,7 +3240,7 @@
   "cycleState": {
     "currentCycleWeek": 3,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 1,
+    "currentWeekDay": 2,
     "dailyDistribution": [
       19,
       9,
@@ -3250,8 +3250,8 @@
       15,
       12
     ],
-    "lastRunDate": "2026-12-8",
-    "booksWrittenToday": 2
+    "lastRunDate": "2026-12-9",
+    "booksWrittenToday": 0
   },
   "authorsState": {
     "victoria_smith": {
