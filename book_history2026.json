@@ -3238,19 +3238,19 @@
     "Scored (The Coopers #4)"
   ],
   "cycleState": {
-    "currentCycleWeek": 3,
+    "currentCycleWeek": 4,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 7,
+    "currentWeekDay": 1,
     "dailyDistribution": [
-      19,
+      13,
+      17,
       9,
-      7,
-      20,
+      24,
       11,
-      15,
+      22,
       12
     ],
-    "lastRunDate": "2026-12-14",
+    "lastRunDate": "2026-12-15",
     "booksWrittenToday": 0
   },
   "authorsState": {
