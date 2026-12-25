@@ -3240,7 +3240,7 @@
   "cycleState": {
     "currentCycleWeek": 1,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 3,
+    "currentWeekDay": 4,
     "dailyDistribution": [
       13,
       17,
@@ -3250,7 +3250,7 @@
       21,
       11
     ],
-    "lastRunDate": "2026-12-24",
+    "lastRunDate": "2026-12-25",
     "booksWrittenToday": 0
   },
   "authorsState": {
