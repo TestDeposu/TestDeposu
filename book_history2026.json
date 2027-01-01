@@ -15,18 +15,18 @@
     "william_clark": 57,
     "isabella_moore": 57,
     "victoria_smith": 57,
-    "thomas_wright": 56,
-    "camille_dubois": 56,
-    "antoine_leroy": 56,
-    "hannah_schmidt": 56,
-    "maximilian_fischer": 56,
-    "giulia_ricci": 56,
-    "marco_conti": 56,
-    "carmen_martinez": 56,
-    "diego_lopez": 56,
-    "beatriz_costa": 56,
-    "marta_wisniewska": 56,
-    "piotr_nowak": 56,
+    "thomas_wright": 57,
+    "camille_dubois": 57,
+    "antoine_leroy": 57,
+    "hannah_schmidt": 57,
+    "maximilian_fischer": 57,
+    "giulia_ricci": 57,
+    "marco_conti": 57,
+    "carmen_martinez": 57,
+    "diego_lopez": 57,
+    "beatriz_costa": 57,
+    "marta_wisniewska": 57,
+    "piotr_nowak": 57,
     "olya_shevchenko": 56,
     "irina_ivanova": 56,
     "natalia_sokolova": 56
@@ -3235,7 +3235,20 @@
     "Until Our Voices Meet",
     "Until the Sand Claims Us",
     "A Wild Radiance:",
-    "Scored (The Coopers #4)"
+    "Scored (The Coopers #4)",
+    "Solace in Winter (Solace, #2)",
+    "The Private Correspondence (Red, White & Royal Blue, #1.5)",
+    "Forget You Saw Her",
+    "Three Sisters",
+    "Grenade",
+    "All Together Now",
+    "People Like You",
+    "Brothers and Sisters",
+    "The Violet Pact",
+    "The Summer We Happened: A Novel – A Small-Town Second-Chance Romance (Bellinger Sisters, 3)",
+    "Dying to Be Us",
+    "Murder Cute: A Novel",
+    "The Last Diva"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
@@ -3251,7 +3264,7 @@
       11
     ],
     "lastRunDate": "2027-1-1",
-    "booksWrittenToday": 0
+    "booksWrittenToday": 12
   },
   "authorsState": {
     "victoria_smith": {
@@ -3260,51 +3273,51 @@
     },
     "thomas_wright": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "camille_dubois": {
-      "currentLocation": "getting absolutely soaked in a sudden autumn downpour with a cheap raincoat",
-      "remainingUses": 0
+      "currentLocation": "huddled under three blankets because the heating bill wasn't paid",
+      "remainingUses": 3
     },
     "antoine_leroy": {
       "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "hannah_schmidt": {
-      "currentLocation": "typing furiously on a smartphone during a crowded subway commute",
-      "remainingUses": 0
+      "currentLocation": "writing after a long but rewarding day at a 9-to-5 job",
+      "remainingUses": 4
     },
     "maximilian_fischer": {
       "currentLocation": "nursing a winter cold with homemade chicken soup while clearing emails",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "giulia_ricci": {
-      "currentLocation": "sitting at a messy, disorganized desk littered with cheap coffee cups",
-      "remainingUses": 0
+      "currentLocation": "typing furiously on a smartphone during a crowded subway commute",
+      "remainingUses": 4
     },
     "marco_conti": {
       "currentLocation": "drinking cheap liquor to stay warm during a city blackout",
-      "remainingUses": 4
+      "remainingUses": 2
     },
     "carmen_martinez": {
       "currentLocation": "writing during a quick lunch break in a noisy office cafeteria",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "diego_lopez": {
       "currentLocation": "writing from a dimly lit, noisy underground dive bar on a Friday night",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "beatriz_costa": {
       "currentLocation": "crashing on a friend's floor to avoid their own freezing apartment",
-      "remainingUses": 4
+      "remainingUses": 3
     },
     "marta_wisniewska": {
       "currentLocation": "trudging through gray, slushy city snow to get to a minimum wage job",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "piotr_nowak": {
       "currentLocation": "currently hiding in the back corner of a quiet, free public library",
-      "remainingUses": 1
+      "remainingUses": 0
     },
     "olya_shevchenko": {
       "currentLocation": "drinking cheap liquor to stay warm during a city blackout",
