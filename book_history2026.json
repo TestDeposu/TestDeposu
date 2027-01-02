@@ -1,12 +1,12 @@
 {
   "authors": {
-    "olivia_harris": 57,
-    "james_miller": 57,
-    "emma_thompson": 57,
-    "chloe_laurent": 57,
-    "klaus_weber": 57,
-    "sofia_bianchi": 57,
-    "lucia_garcia": 57,
+    "olivia_harris": 58,
+    "james_miller": 58,
+    "emma_thompson": 58,
+    "chloe_laurent": 58,
+    "klaus_weber": 58,
+    "sofia_bianchi": 58,
+    "lucia_garcia": 58,
     "tiago_silva": 57,
     "anna_kowalska": 57,
     "elena_volkova": 57,
@@ -27,9 +27,9 @@
     "beatriz_costa": 57,
     "marta_wisniewska": 57,
     "piotr_nowak": 57,
-    "olya_shevchenko": 56,
-    "irina_ivanova": 56,
-    "natalia_sokolova": 56
+    "olya_shevchenko": 57,
+    "irina_ivanova": 57,
+    "natalia_sokolova": 57
   },
   "books": [
     "Untitled (A Court of Thorns and Roses, #6)",
@@ -3248,12 +3248,23 @@
     "The Summer We Happened: A Novel – A Small-Town Second-Chance Romance (Bellinger Sisters, 3)",
     "Dying to Be Us",
     "Murder Cute: A Novel",
-    "The Last Diva"
+    "The Last Diva",
+    "Highway Full of Night",
+    "Hunger",
+    "Best Laid Plans",
+    "Hunt the Wild Night: A Huntress & Thief Novel",
+    "Spinsters",
+    "Bigfoot Must Die",
+    "Liar's Rule (The Folk of the Air, #4)",
+    "Thirtysomething: A Love Story – A Childhood Neighbors-to-Lovers Hometown Romance",
+    "The Model Family",
+    "Summer Camp Romance",
+    "See Jane Run (Juniper Grey #1)"
   ],
   "cycleState": {
     "currentCycleWeek": 2,
     "fullCapacityWeek": 2,
-    "currentWeekDay": 4,
+    "currentWeekDay": 5,
     "dailyDistribution": [
       8,
       22,
@@ -3263,8 +3274,8 @@
       20,
       11
     ],
-    "lastRunDate": "2027-1-1",
-    "booksWrittenToday": 12
+    "lastRunDate": "2027-1-2",
+    "booksWrittenToday": 10
   },
   "authorsState": {
     "victoria_smith": {
@@ -3321,43 +3332,43 @@
     },
     "olya_shevchenko": {
       "currentLocation": "drinking cheap liquor to stay warm during a city blackout",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "irina_ivanova": {
-      "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 0
+      "currentLocation": "recovering from a wild party on a stained thrift-store couch",
+      "remainingUses": 4
     },
     "natalia_sokolova": {
       "currentLocation": "crashing on a friend's floor to avoid their own freezing apartment",
-      "remainingUses": 3
+      "remainingUses": 2
     },
     "olivia_harris": {
-      "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
-      "remainingUses": 0
+      "currentLocation": "hosting a winter masquerade ball at a rented historic estate",
+      "remainingUses": 2
     },
     "james_miller": {
-      "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
-      "remainingUses": 0
+      "currentLocation": "hosting a winter masquerade ball at a rented historic estate",
+      "remainingUses": 3
     },
     "emma_thompson": {
       "currentLocation": "relaxing on a bear rug by the fireplace in a Swiss ski chalet",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "chloe_laurent": {
-      "currentLocation": "sneaking in a few pages while waiting in the car for the kids' school to let out",
-      "remainingUses": 0
+      "currentLocation": "hosting a winter masquerade ball at a rented historic estate",
+      "remainingUses": 2
     },
     "klaus_weber": {
       "currentLocation": "writing during a 15-minute break on a grueling night shift",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "sofia_bianchi": {
       "currentLocation": "reviewing manuscripts by the marble fireplace after a long corporate day",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "lucia_garcia": {
       "currentLocation": "attending a private winter art auction in the city",
-      "remainingUses": 2
+      "remainingUses": 1
     },
     "tiago_silva": {
       "currentLocation": "relaxing on the balcony of a luxury penthouse overlooking the city lights",
